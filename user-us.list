@@ -45,3 +45,43 @@ DOMAIN-SUFFIX,ingestion.claicode.com
 # npm i -g command-code
 # DOMAIN-SUFFIX,npmjs.org
 # DOMAIN-SUFFIX,registry.npmjs.org
+
+
+# ==============================================================================
+# --- [ Google Antigravity - AI IDE ] ---
+# 用途：确保 Antigravity 客户端、OAuth 登录、模型接口及更新全部走美国节点
+# 收录原则：覆盖专属域、Google Cloud Code / Gemini API、鉴权及静态资源 CDN
+# ==============================================================================
+
+# --- [ Antigravity 官网与专属域 ] ---
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.dev
+DOMAIN-SUFFIX,idx.dev
+
+# --- [ 核心 API & AI 模型接口 ] ---
+# googleapis.com 覆盖：cloudcode-pa / daily-cloudcode-pa / antigravity-pa /
+# generativelanguage / oauth2 / play 等核心后端接口
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,ai.google.dev
+DOMAIN-SUFFIX,google.dev
+
+# --- [ Google 账号鉴权 & 关联服务 ] ---
+# 涵盖 accounts.google.com / aistudio.google.com / clients6.google.com 等
+# 提示：此条会让所有 google.com 域名走美国；如只想让日常搜索走别的地区，
+# 可注释掉 google.com 一行，并取消下方细粒度域名的注释
+DOMAIN-SUFFIX,google.com
+# DOMAIN,accounts.google.com
+# DOMAIN-SUFFIX,aistudio.google.com
+# DOMAIN-SUFFIX,clients6.google.com
+# DOMAIN-SUFFIX,apis.google.com
+
+# --- [ 静态资源 / 头像附件 / 安装与自动更新 CDN ] ---
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,withgoogle.com
+DOMAIN-SUFFIX,1e100.net
+
+# --- [ 扩展插件市场 - Open VSX (防安装插件卡顿) ] ---
+DOMAIN-SUFFIX,open-vsx.org
