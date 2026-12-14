@@ -53,7 +53,12 @@ DOMAIN-SUFFIX,ingestion.claicode.com
 # 收录原则：覆盖专属域、Google Cloud Code / Gemini API、鉴权及静态资源 CDN
 # ==============================================================================
 
-# --- [ Antigravity 官网与专属域 ] ---
+# --- [ Antigravity 官网与专属域 & Google 新顶级域 ] ---
+# .google 覆盖：antigravity.google / dns.google（含内核 DoT 853 端口解析）
+# .goog   覆盖：antigravity-unleash.goog / pki.goog 等后台配置与证书域
+DOMAIN,dns.google
+DOMAIN-SUFFIX,google
+DOMAIN-SUFFIX,goog
 DOMAIN-SUFFIX,antigravity.google
 DOMAIN-SUFFIX,antigravity.dev
 DOMAIN-SUFFIX,idx.dev
@@ -67,9 +72,9 @@ DOMAIN-SUFFIX,google.dev
 
 # --- [ Google 账号鉴权 & 关联服务 ] ---
 # 涵盖 accounts.google.com / aistudio.google.com / clients6.google.com 等
-# 提示：此条会让所有 google.com 域名走美国；如只想让日常搜索走别的地区，
-# 可注释掉 google.com 一行，并取消下方细粒度域名的注释
+# 补充 google.com.hk 防止地区跳转或登录校验漏去香港
 DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,google.com.hk
 # DOMAIN,accounts.google.com
 # DOMAIN-SUFFIX,aistudio.google.com
 # DOMAIN-SUFFIX,clients6.google.com
